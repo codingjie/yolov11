@@ -1,0 +1,12 @@
+# 4090
+#train: /home/think/mnt/mnt/mnt/xj/datasets/data2/images/train/
+#val: /home/think/mnt/mnt/mnt/xj/datasets/data2/images/val/
+#test: /home/think/mnt/mnt/mnt/xj/datasets/data2/images/test/
+
+# 90
+train: /mnt/xj/datasets/data2/images/train/
+val: /mnt/xj/datasets/data2/images/val/
+test: /mnt/xj/datasets/data2/images/test/
+
+nc: 4
+names: ["badge","person","clothes","wrongclothes"]

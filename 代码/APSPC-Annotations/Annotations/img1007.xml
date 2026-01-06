@@ -1,0 +1,26 @@
+<annotation>
+	<folder>无类别提示</folder>
+	<filename>img1007.jpg</filename>
+	<path>E:\lxc\新建文件夹\无类别提示\img1007.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2560</width>
+		<height>1920</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>qikeng</name>
+		<pose>Unspecified</pose>
+		<truncated>1</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1</xmin>
+			<ymin>885</ymin>
+			<xmax>2560</xmax>
+			<ymax>941</ymax>
+		</bndbox>
+	</object>
+</annotation>

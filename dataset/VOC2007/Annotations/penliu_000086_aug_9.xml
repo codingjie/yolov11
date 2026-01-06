@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>penliu_000086_aug_9.jpg</filename>
+	<path>E:\铝型材数据集\整理后图像\JPEGImages\penliu_000086_aug_9.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2560</width>
+		<height>1920</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>penliu</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1838</xmin>
+			<ymin>704</ymin>
+			<xmax>2078</xmax>
+			<ymax>794</ymax>
+		</bndbox>
+	</object>
+</annotation>

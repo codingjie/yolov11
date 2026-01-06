@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>zangdian_000120_aug_4.jpg</filename>
+	<path>E:\铝型材数据集\整理后图像\JPEGImages\zangdian_000120_aug_4.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2560</width>
+		<height>1920</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>zangdian</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>1369</xmin>
+			<ymin>1049</ymin>
+			<xmax>1464</xmax>
+			<ymax>1128</ymax>
+		</bndbox>
+	</object>
+</annotation>

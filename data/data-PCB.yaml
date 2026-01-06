@@ -1,0 +1,10 @@
+# 4090
+train: /home/think/mnt/mnt/mnt/xj/datasets/PCB/images/train/
+val: /home/think/mnt/mnt/mnt/xj/datasets/PCB/images/val/
+test: /home/think/mnt/mnt/mnt/xj/datasets/PCB/images/test/
+
+# number of classes
+nc: 6
+
+# class names
+names: ['mouse_bite', 'short', 'open_circuit', 'spurious_copper', 'spur', 'missing_hole']

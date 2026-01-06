@@ -1,0 +1,12 @@
+# 4090
+#train: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/train/
+#val: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/val/
+#test: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/test/
+
+# 90
+train: /mnt/SPC/yolo11-main/dataset/VOC2007/JPEGImages/train
+val: /mnt/SPC/yolo11-main/dataset/VOC2007/JPEGImages/val
+test: /mnt/SPC/yolo11-main/dataset/VOC2007/JPEGImages/test
+
+nc: 3
+names: ["cahua","penliu","zangdian"]

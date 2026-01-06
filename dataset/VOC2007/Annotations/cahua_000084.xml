@@ -1,0 +1,26 @@
+<annotation>
+	<folder>JPEGImages</folder>
+	<filename>cahua_000084.jpg</filename>
+	<path>E:\铝型材数据集\整理后图像\JPEGImages\cahua_000084.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2560</width>
+		<height>1920</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cahua</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>826</xmin>
+			<ymin>447</ymin>
+			<xmax>2028</xmax>
+			<ymax>1054</ymax>
+		</bndbox>
+	</object>
+</annotation>

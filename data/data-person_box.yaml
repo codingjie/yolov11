@@ -1,0 +1,7 @@
+# 4090
+train: /home/think/mnt/mnt/mnt/xj/datasets/person_box/images/train/
+val: /home/think/mnt/mnt/mnt/xj/datasets/person_box/images/val/
+test: /home/think/mnt/mnt/mnt/xj/datasets/person_box/images/test/
+
+nc: 2
+names: ['person', 'box']

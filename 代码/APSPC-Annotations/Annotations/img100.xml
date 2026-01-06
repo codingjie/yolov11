@@ -1,0 +1,26 @@
+<annotation>
+	<folder>凸粉</folder>
+	<filename>img100.jpg</filename>
+	<path>E:\lxc\有类别提示\凸粉\img100.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>2560</width>
+		<height>1920</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>tufen</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>7</xmin>
+			<ymin>1025</ymin>
+			<xmax>1179</xmax>
+			<ymax>1275</ymax>
+		</bndbox>
+	</object>
+</annotation>

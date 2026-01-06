@@ -1,0 +1,12 @@
+# 4090
+#train: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/train/
+#val: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/val/
+#test: /home/think/mnt/mnt/mnt/xj/datasets/data1/images/test/
+
+# 90
+train: /mnt/xj/datasets/data1/images/train/
+val: /mnt/xj/datasets/data1/images/val/
+test: /mnt/xj/datasets/data1/images/test/
+
+nc: 6
+names: ["badge","person","glove","wrongglove","operatingbar","powerchecker"]

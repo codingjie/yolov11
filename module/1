@@ -1,0 +1,27 @@
+
+Traceback  (most recent call last):
+  File "/mnt/SPC/yolo11-main/train3.py", line 6, in <module>
+    from ultralytics import YOLO
+  File "/mnt/SPC/yolo11-main/ultralytics/__init__.py", line 11, in <module>
+    from ultralytics.data.explorer.explorer import Explorer
+  File "/mnt/SPC/yolo11-main/ultralytics/data/__init__.py", line 3, in <module>
+    from .base import BaseDataset
+  File "/mnt/SPC/yolo11-main/ultralytics/data/base.py", line 18, in <module>
+    from .utils import FORMATS_HELP_MSG, HELP_URL, IMG_FORMATS
+  File "/mnt/SPC/yolo11-main/ultralytics/data/utils.py", line 18, in <module>
+    from ultralytics.nn.autobackend import check_class_names
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/__init__.py", line 3, in <module>
+    from .tasks import (
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/tasks.py", line 14, in <module>
+    from ultralytics.nn.modules import (
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/modules/__init__.py", line 20, in <module>
+    from .block import (
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/modules/block.py", line 10, in <module>
+    from .conv import Conv, DWConv, GhostConv, LightConv, RepConv, autopad
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/modules/conv.py", line 10, in <module>
+    from ultralytics.nn.extra_modules.block import DynamicConv_Single, drop_path
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/extra_modules/__init__.py", line 1, in <module>
+    from .afpn import *
+  File "/mnt/SPC/yolo11-main/ultralytics/nn/extra_modules/afpn.py", line 5, in <module>
+    from ..modules.conv import Conv
+ImportError: cannot import name 'Conv' from partially initialized module 'ultralytics.nn.modules.conv' (most likely due to a circular import) (/mnt/SPC/yolo11-main/ultralytics/nn/modules/conv.py)
